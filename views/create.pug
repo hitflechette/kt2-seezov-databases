@@ -1,0 +1,17 @@
+doctype html
+html(lang="ru")
+  head
+    meta(charset="UTF-8")
+    title Создать пользователя
+  body
+    h1 Создать пользователя
+
+    form(method="POST" action="/users")
+      div
+        label Имя:
+        input(type="text" name="name" required)
+      div
+        label Email:
+        input(type="email" name="email" required)
+      button(type="submit") Создать
+      a(href="/users") Отмена

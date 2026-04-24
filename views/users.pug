@@ -1,0 +1,22 @@
+doctype html
+html
+  head
+    title Пользователи
+  body
+    h1 Список пользователей
+    
+    a(href="/users/create") Добавить
+    
+    br
+    br
+    
+    table(border="1")
+      tr
+        th ID
+        th Имя  
+        th Email
+      each user in users
+        tr
+          td= user.id
+          td= user.name
+          td= user.email
